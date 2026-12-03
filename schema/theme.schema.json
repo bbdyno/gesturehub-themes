@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/bbdyno/gesturehub-themes/main/schema/theme.schema.json",
+  "title": "GestureHub 테마",
+  "description": "GestureHub 앱 전체의 색과 모양을 정하는 테마 파일(.ghtheme 또는 .json).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["formatVersion", "id", "name", "appearance", "colors"],
+  "properties": {
+    "formatVersion": {
+      "description": "파일 형식 버전. 지금은 1.",
+      "const": 1
+    },
+    "id": {
+      "description": "겹치지 않는 식별자. 영문 소문자·숫자·점·하이픈·밑줄, 2~64자. builtin.으로 시작할 수 없습니다.",
+      "type": "string",
+      "pattern": "^(?!builtin\\.)[a-z0-9][a-z0-9._-]{1,63}$"
+    },
+    "name": {
+      "description": "앱에 보이는 테마 이름.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "author": {
+      "description": "만든 사람이나 원작 프로젝트.",
+      "type": "string",
+      "maxLength": 60
+    },
+    "version": {
+      "description": "테마 버전. 고칠 때마다 올립니다. 앱은 더 높은 버전이 있으면 업데이트를 보여 줍니다.",
+      "type": "string",
+      "pattern": "^\\d+(\\.\\d+){0,3}$"
+    },
+    "summary": {
+      "description": "한 줄 설명.",
+      "type": "string",
+      "maxLength": 120
+    },
+    "appearance": {
+      "description": "앱 모양. system은 macOS 설정을 따릅니다.",
+      "enum": ["system", "light", "dark"]
+    },
+    "translucency": {
+      "description": "창 뒤 비침 정도. 0은 불투명, 1은 가장 투명. 없으면 0. 사용자가 설정에서 덮어쓸 수 있고, 손쉬운 사용의 '투명도 줄이기'가 켜져 있으면 쓰지 않습니다.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "license": {
+      "description": "색 조합의 라이선스(원작이 있을 때).",
+      "type": "string"
+    },
+    "source": {
+      "description": "원작 주소(원작이 있을 때).",
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "colors": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["accent", "canvas", "canvasGlow", "surface", "elevated", "separator", "touch", "success", "danger"],
+      "properties": {
+        "accent": { "$ref": "#/$defs/color", "description": "강조색(선택 표시, 주요 버튼, 슬라이더)." },
+        "canvas": { "$ref": "#/$defs/color", "description": "기기 뒤 캔버스 배경." },
+        "canvasGlow": { "$ref": "#/$defs/color", "description": "캔버스 가운데의 은은한 빛. 투명도를 넣어 주세요(#RRGGBBAA)." },
+        "surface": { "$ref": "#/$defs/color", "description": "인스펙터·카드 배경." },
+        "elevated": { "$ref": "#/$defs/color", "description": "카드 안의 한 단계 올라온 면." },
+        "separator": { "$ref": "#/$defs/color", "description": "구분선." },
+        "touch": { "$ref": "#/$defs/color", "description": "화면 위 손가락 표시." },
+        "success": { "$ref": "#/$defs/color", "description": "진행 중·성공 표시." },
+        "danger": { "$ref": "#/$defs/color", "description": "경고·실패 표시." }
+      }
+    }
+  },
+  "$defs": {
+    "hex": {
+      "type": "string",
+      "pattern": "^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$"
+    },
+    "color": {
+      "description": "라이트·다크 공통 색 하나, 또는 모양마다 다른 두 색.",
+      "oneOf": [
+        { "$ref": "#/$defs/hex" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["light", "dark"],
+          "properties": {
+            "light": { "$ref": "#/$defs/hex" },
+            "dark": { "$ref": "#/$defs/hex" }
+          }
+        }
+      ]
+    }
+  }
+}

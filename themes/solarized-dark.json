@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "solarized-dark",
+  "name": "Solarized Dark",
+  "author": "Ethan Schoonover",
+  "version": "1.0.0",
+  "summary": "깊은 청록 바탕. Solarized Light와 같은 강조색을 씁니다",
+  "appearance": "dark",
+  "license": "MIT",
+  "source": "https://github.com/altercation/solarized",
+  "colors": {
+    "accent": "#268BD2",
+    "canvas": "#002B36",
+    "canvasGlow": "#268BD226",
+    "surface": "#073642",
+    "elevated": "#586E7540",
+    "separator": "#586E7580",
+    "touch": "#2AA198",
+    "success": "#859900",
+    "danger": "#DC322F"
+  }
+}

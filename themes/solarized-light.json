@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "solarized-light",
+  "name": "Solarized Light",
+  "author": "Ethan Schoonover",
+  "version": "1.0.0",
+  "summary": "눈이 편한 미색 바탕에 정밀하게 맞춘 대비",
+  "appearance": "light",
+  "license": "MIT",
+  "source": "https://github.com/altercation/solarized",
+  "colors": {
+    "accent": "#268BD2",
+    "canvas": "#FDF6E3",
+    "canvasGlow": "#268BD21C",
+    "surface": "#EEE8D5",
+    "elevated": "#FDF6E3",
+    "separator": "#93A1A166",
+    "touch": "#D33682",
+    "success": "#859900",
+    "danger": "#DC322F"
+  }
+}

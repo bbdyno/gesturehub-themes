@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "gruvbox-dark",
+  "name": "Gruvbox Dark",
+  "author": "Pavel Pertsev",
+  "version": "1.0.0",
+  "summary": "레트로 감성의 따뜻한 갈색 어둠과 주황 강조",
+  "appearance": "dark",
+  "license": "MIT",
+  "source": "https://github.com/morhetz/gruvbox",
+  "colors": {
+    "accent": "#FE8019",
+    "canvas": "#282828",
+    "canvasGlow": "#FE801922",
+    "surface": "#1D2021",
+    "elevated": "#3C3836",
+    "separator": "#504945",
+    "touch": "#8EC07C",
+    "success": "#B8BB26",
+    "danger": "#FB4934"
+  }
+}

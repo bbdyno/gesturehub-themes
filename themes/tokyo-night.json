@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "tokyo-night",
+  "name": "Tokyo Night",
+  "author": "enkia",
+  "version": "1.0.0",
+  "summary": "도쿄의 밤거리 불빛을 닮은 남색 바탕과 푸른 강조",
+  "appearance": "dark",
+  "license": "MIT",
+  "source": "https://github.com/enkia/tokyo-night-vscode-theme",
+  "colors": {
+    "accent": "#7AA2F7",
+    "canvas": "#1A1B26",
+    "canvasGlow": "#7AA2F726",
+    "surface": "#16161E",
+    "elevated": "#292E42",
+    "separator": "#565F8966",
+    "touch": "#BB9AF7",
+    "success": "#9ECE6A",
+    "danger": "#F7768E"
+  }
+}

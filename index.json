@@ -1,0 +1,211 @@
+{
+  "formatVersion": 1,
+  "themes": [
+    {
+      "id": "catppuccin-latte",
+      "name": "Catppuccin Latte",
+      "author": "Catppuccin",
+      "version": "1.0.0",
+      "summary": "부드러운 파스텔 라이트 테마. 보랏빛 Mauve 강조",
+      "appearance": "light",
+      "path": "themes/catppuccin-latte.json",
+      "preview": {
+        "accent": "#8839EF",
+        "canvas": "#EFF1F5",
+        "canvasGlow": "#8839EF1A",
+        "surface": "#E6E9EF",
+        "elevated": "#EFF1F5",
+        "separator": "#BCC0CC"
+      }
+    },
+    {
+      "id": "catppuccin-mocha",
+      "name": "Catppuccin Mocha",
+      "author": "Catppuccin",
+      "version": "1.0.0",
+      "summary": "포근한 파스텔 다크 테마. 창 뒤가 은은하게 비칩니다",
+      "appearance": "dark",
+      "path": "themes/catppuccin-mocha.json",
+      "preview": {
+        "accent": "#CBA6F7",
+        "canvas": "#1E1E2E",
+        "canvasGlow": "#CBA6F726",
+        "surface": "#181825",
+        "elevated": "#313244",
+        "separator": "#45475A"
+      },
+      "translucency": 0.3
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "author": "Dracula Theme",
+      "version": "1.0.0",
+      "summary": "보랏빛 강조색과 분홍·초록이 어우러진 어두운 테마",
+      "appearance": "dark",
+      "path": "themes/dracula.json",
+      "preview": {
+        "accent": "#BD93F9",
+        "canvas": "#282A36",
+        "canvasGlow": "#BD93F92E",
+        "surface": "#21222C",
+        "elevated": "#44475A",
+        "separator": "#6272A466"
+      }
+    },
+    {
+      "id": "github-dark",
+      "name": "GitHub Dark",
+      "author": "GitHub",
+      "version": "1.0.0",
+      "summary": "GitHub 다크 모드의 짙은 남색 바탕과 선명한 파란 강조",
+      "appearance": "dark",
+      "path": "themes/github-dark.json",
+      "preview": {
+        "accent": "#2F81F7",
+        "canvas": "#0D1117",
+        "canvasGlow": "#2F81F724",
+        "surface": "#161B22",
+        "elevated": "#21262D",
+        "separator": "#30363D"
+      }
+    },
+    {
+      "id": "github-light",
+      "name": "GitHub Light",
+      "author": "GitHub",
+      "version": "1.0.0",
+      "summary": "GitHub 웹과 같은 깔끔한 흰 바탕과 파란 강조",
+      "appearance": "light",
+      "path": "themes/github-light.json",
+      "preview": {
+        "accent": "#0969DA",
+        "canvas": "#F6F8FA",
+        "canvasGlow": "#0969DA14",
+        "surface": "#FFFFFF",
+        "elevated": "#F6F8FA",
+        "separator": "#D0D7DE"
+      }
+    },
+    {
+      "id": "gruvbox-dark",
+      "name": "Gruvbox Dark",
+      "author": "Pavel Pertsev",
+      "version": "1.0.0",
+      "summary": "레트로 감성의 따뜻한 갈색 어둠과 주황 강조",
+      "appearance": "dark",
+      "path": "themes/gruvbox-dark.json",
+      "preview": {
+        "accent": "#FE8019",
+        "canvas": "#282828",
+        "canvasGlow": "#FE801922",
+        "surface": "#1D2021",
+        "elevated": "#3C3836",
+        "separator": "#504945"
+      }
+    },
+    {
+      "id": "gruvbox-light",
+      "name": "Gruvbox Light",
+      "author": "Pavel Pertsev",
+      "version": "1.0.0",
+      "summary": "빛바랜 종이 같은 크림색 바탕에 짙은 주황 강조",
+      "appearance": "light",
+      "path": "themes/gruvbox-light.json",
+      "preview": {
+        "accent": "#AF3A03",
+        "canvas": "#FBF1C7",
+        "canvasGlow": "#AF3A031A",
+        "surface": "#F2E5BC",
+        "elevated": "#F9F5D7",
+        "separator": "#D5C4A1"
+      }
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "author": "Arctic Ice Studio",
+      "version": "1.0.0",
+      "summary": "북극의 차가운 청회색. 서리 낀 유리처럼 창 뒤가 살짝 비칩니다",
+      "appearance": "dark",
+      "path": "themes/nord.json",
+      "preview": {
+        "accent": "#88C0D0",
+        "canvas": "#2E3440",
+        "canvasGlow": "#88C0D026",
+        "surface": "#3B4252",
+        "elevated": "#434C5E",
+        "separator": "#4C566A"
+      },
+      "translucency": 0.35
+    },
+    {
+      "id": "one-dark",
+      "name": "One Dark",
+      "author": "Atom",
+      "version": "1.0.0",
+      "summary": "Atom 편집기의 기본 어두운 테마. 차분한 회청색과 하늘색 강조",
+      "appearance": "dark",
+      "path": "themes/one-dark.json",
+      "preview": {
+        "accent": "#61AFEF",
+        "canvas": "#282C34",
+        "canvasGlow": "#61AFEF22",
+        "surface": "#21252B",
+        "elevated": "#2C313A",
+        "separator": "#181A1F"
+      }
+    },
+    {
+      "id": "solarized-dark",
+      "name": "Solarized Dark",
+      "author": "Ethan Schoonover",
+      "version": "1.0.0",
+      "summary": "깊은 청록 바탕. Solarized Light와 같은 강조색을 씁니다",
+      "appearance": "dark",
+      "path": "themes/solarized-dark.json",
+      "preview": {
+        "accent": "#268BD2",
+        "canvas": "#002B36",
+        "canvasGlow": "#268BD226",
+        "surface": "#073642",
+        "elevated": "#586E7540",
+        "separator": "#586E7580"
+      }
+    },
+    {
+      "id": "solarized-light",
+      "name": "Solarized Light",
+      "author": "Ethan Schoonover",
+      "version": "1.0.0",
+      "summary": "눈이 편한 미색 바탕에 정밀하게 맞춘 대비",
+      "appearance": "light",
+      "path": "themes/solarized-light.json",
+      "preview": {
+        "accent": "#268BD2",
+        "canvas": "#FDF6E3",
+        "canvasGlow": "#268BD21C",
+        "surface": "#EEE8D5",
+        "elevated": "#FDF6E3",
+        "separator": "#93A1A166"
+      }
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "author": "enkia",
+      "version": "1.0.0",
+      "summary": "도쿄의 밤거리 불빛을 닮은 남색 바탕과 푸른 강조",
+      "appearance": "dark",
+      "path": "themes/tokyo-night.json",
+      "preview": {
+        "accent": "#7AA2F7",
+        "canvas": "#1A1B26",
+        "canvasGlow": "#7AA2F726",
+        "surface": "#16161E",
+        "elevated": "#292E42",
+        "separator": "#565F8966"
+      }
+    }
+  ]
+}

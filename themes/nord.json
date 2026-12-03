@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "id": "nord",
+  "name": "Nord",
+  "author": "Arctic Ice Studio",
+  "version": "1.0.0",
+  "summary": "북극의 차가운 청회색. 서리 낀 유리처럼 창 뒤가 살짝 비칩니다",
+  "appearance": "dark",
+  "translucency": 0.35,
+  "license": "MIT",
+  "source": "https://github.com/nordtheme/nord",
+  "colors": {
+    "accent": "#88C0D0",
+    "canvas": "#2E3440",
+    "canvasGlow": "#88C0D026",
+    "surface": "#3B4252",
+    "elevated": "#434C5E",
+    "separator": "#4C566A",
+    "touch": "#8FBCBB",
+    "success": "#A3BE8C",
+    "danger": "#BF616A"
+  }
+}

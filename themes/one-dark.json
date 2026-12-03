@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "one-dark",
+  "name": "One Dark",
+  "author": "Atom",
+  "version": "1.0.0",
+  "summary": "Atom 편집기의 기본 어두운 테마. 차분한 회청색과 하늘색 강조",
+  "appearance": "dark",
+  "license": "MIT",
+  "source": "https://github.com/atom/atom/tree/master/packages/one-dark-ui",
+  "colors": {
+    "accent": "#61AFEF",
+    "canvas": "#282C34",
+    "canvasGlow": "#61AFEF22",
+    "surface": "#21252B",
+    "elevated": "#2C313A",
+    "separator": "#181A1F",
+    "touch": "#C678DD",
+    "success": "#98C379",
+    "danger": "#E06C75"
+  }
+}

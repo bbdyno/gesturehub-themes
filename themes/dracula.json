@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "dracula",
+  "name": "Dracula",
+  "author": "Dracula Theme",
+  "version": "1.0.0",
+  "summary": "보랏빛 강조색과 분홍·초록이 어우러진 어두운 테마",
+  "appearance": "dark",
+  "license": "MIT",
+  "source": "https://github.com/dracula/dracula-theme",
+  "colors": {
+    "accent": "#BD93F9",
+    "canvas": "#282A36",
+    "canvasGlow": "#BD93F92E",
+    "surface": "#21222C",
+    "elevated": "#44475A",
+    "separator": "#6272A466",
+    "touch": "#FF79C6",
+    "success": "#50FA7B",
+    "danger": "#FF5555"
+  }
+}

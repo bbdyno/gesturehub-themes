@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "gruvbox-light",
+  "name": "Gruvbox Light",
+  "author": "Pavel Pertsev",
+  "version": "1.0.0",
+  "summary": "빛바랜 종이 같은 크림색 바탕에 짙은 주황 강조",
+  "appearance": "light",
+  "license": "MIT",
+  "source": "https://github.com/morhetz/gruvbox",
+  "colors": {
+    "accent": "#AF3A03",
+    "canvas": "#FBF1C7",
+    "canvasGlow": "#AF3A031A",
+    "surface": "#F2E5BC",
+    "elevated": "#F9F5D7",
+    "separator": "#D5C4A1",
+    "touch": "#076678",
+    "success": "#79740E",
+    "danger": "#9D0006"
+  }
+}

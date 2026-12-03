@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "id": "catppuccin-mocha",
+  "name": "Catppuccin Mocha",
+  "author": "Catppuccin",
+  "version": "1.0.0",
+  "summary": "포근한 파스텔 다크 테마. 창 뒤가 은은하게 비칩니다",
+  "appearance": "dark",
+  "translucency": 0.3,
+  "license": "MIT",
+  "source": "https://github.com/catppuccin/catppuccin",
+  "colors": {
+    "accent": "#CBA6F7",
+    "canvas": "#1E1E2E",
+    "canvasGlow": "#CBA6F726",
+    "surface": "#181825",
+    "elevated": "#313244",
+    "separator": "#45475A",
+    "touch": "#F5C2E7",
+    "success": "#A6E3A1",
+    "danger": "#F38BA8"
+  }
+}

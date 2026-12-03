@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "catppuccin-latte",
+  "name": "Catppuccin Latte",
+  "author": "Catppuccin",
+  "version": "1.0.0",
+  "summary": "부드러운 파스텔 라이트 테마. 보랏빛 Mauve 강조",
+  "appearance": "light",
+  "license": "MIT",
+  "source": "https://github.com/catppuccin/catppuccin",
+  "colors": {
+    "accent": "#8839EF",
+    "canvas": "#EFF1F5",
+    "canvasGlow": "#8839EF1A",
+    "surface": "#E6E9EF",
+    "elevated": "#EFF1F5",
+    "separator": "#BCC0CC",
+    "touch": "#EA76CB",
+    "success": "#40A02B",
+    "danger": "#D20F39"
+  }
+}

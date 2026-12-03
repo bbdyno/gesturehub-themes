@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "github-dark",
+  "name": "GitHub Dark",
+  "author": "GitHub",
+  "version": "1.0.0",
+  "summary": "GitHub 다크 모드의 짙은 남색 바탕과 선명한 파란 강조",
+  "appearance": "dark",
+  "license": "MIT",
+  "source": "https://github.com/primer/github-vscode-theme",
+  "colors": {
+    "accent": "#2F81F7",
+    "canvas": "#0D1117",
+    "canvasGlow": "#2F81F724",
+    "surface": "#161B22",
+    "elevated": "#21262D",
+    "separator": "#30363D",
+    "touch": "#A371F7",
+    "success": "#3FB950",
+    "danger": "#F85149"
+  }
+}

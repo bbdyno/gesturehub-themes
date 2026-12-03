@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "github-light",
+  "name": "GitHub Light",
+  "author": "GitHub",
+  "version": "1.0.0",
+  "summary": "GitHub 웹과 같은 깔끔한 흰 바탕과 파란 강조",
+  "appearance": "light",
+  "license": "MIT",
+  "source": "https://github.com/primer/github-vscode-theme",
+  "colors": {
+    "accent": "#0969DA",
+    "canvas": "#F6F8FA",
+    "canvasGlow": "#0969DA14",
+    "surface": "#FFFFFF",
+    "elevated": "#F6F8FA",
+    "separator": "#D0D7DE",
+    "touch": "#8250DF",
+    "success": "#1A7F37",
+    "danger": "#CF222E"
+  }
+}
